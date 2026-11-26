@@ -1,0 +1,125 @@
+/* Базовый сброс */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #1a202c;
+  padding: 40px 20px;
+}
+
+h2 {
+  margin: 40px 0 20px;
+  font-size: 22px;
+  text-align: center;
+}
+
+/* ===== ЗАДАНИЕ 1: Адаптивная сетка ===== */
+.auto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.auto-grid .item {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-weight: bold;
+}
+
+/* ===== ЗАДАНИЕ 2: Bento Grid ===== */
+.bento {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 140px;
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.bento div {
+  border-radius: 16px;
+  padding: 20px;
+  color: #fff;
+  font-weight: bold;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bento-1 {
+  background: #7c3aed;
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.bento-2 {
+  background: #3182ce;
+}
+
+.bento-3 {
+  background: #38a169;
+}
+
+.bento-4 {
+  background: #ed8936;
+  grid-column: span 2;
+}
+
+.bento-5 {
+  background: #e53e3e;
+}
+
+.bento-6 {
+  background: #805ad5;
+}
+
+/* ===== ЗАДАНИЕ 3: Финальный проект ===== */
+.final-project {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+}
+
+.project-card .thumb {
+  height: 140px;
+  background: linear-gradient(135deg, #7c3aed, #3182ce);
+}
+
+.project-card .body {
+  padding: 20px;
+}
+
+.project-card .body h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.project-card .body p {
+  font-size: 14px;
+  color: #4a5568;
+  line-height: 1.5;
+}
